@@ -45,10 +45,39 @@ In your tablet's display settings, choose the longest delay before sleep.
 | **Daily** | Weather, calendar, tasks, notes, timer, clipboard, files, notifications |
 | **Second screen** | Your tablet extends the Windows desktop, with touch or mouse |
 
+## A look at the pages
+
+Sample content, every page can be rearranged.
+
+### Music
+
+![Music page](images/music.png)
+
+### Screen mirroring
+
+Your PC screen on the tablet, with touch. It can also work as a second screen.
+
+![Screen page](images/screen.png)
+
+### Games
+
+![Games page](images/games.png)
+
+### Dev
+
 ![Dev page](images/dev.png)
+
+### Claude Code
+
+![Claude Code page](images/claude.png)
+
+### Daily
+
 ![Daily page](images/daily.png)
-![PC page](images/pc.png)
-![Claude page](images/claude.png)
+
+### PC control
+
+![PC control page](images/pc.png)
 
 ## Requirements
 
